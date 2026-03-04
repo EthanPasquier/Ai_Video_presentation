@@ -1,0 +1,39 @@
+{
+  "name": "test-video",
+  "version": "1.0.0",
+  "description": "Kurzgesagt-style video generator",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts KurzgesagtVideo out/video.mp4",
+    "render": "remotion render src/index.ts KurzgesagtVideo out/video.mp4",
+    "generate": "tsx src/cli/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^1.43.0",
+    "@remotion/animation-utils": "^4.0.432",
+    "@remotion/bundler": "^4.0.432",
+    "@remotion/cli": "^4.0.432",
+    "@remotion/renderer": "^4.0.432",
+    "@remotion/transitions": "^4.0.432",
+    "@types/react": "^19.2.14",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.7",
+    "mp3-duration": "^1.1.0",
+    "ora": "^5.4.1",
+    "prompts": "^2.4.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.432",
+    "replicate": "^1.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/prompts": "^2.4.9"
+  }
+}
